@@ -2,9 +2,9 @@
 
 Entry for [The Hundred-Play Pitch Jam](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd).
 
-![bounty](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/badge.svg)
-![rank](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/badge/freysiatiara/hundred-play-20261207-v3/rank.svg)
-![reward](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/badge/freysiatiara/hundred-play-20261207-v3/reward.svg)
+![bounty](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)
+![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/freysiatiara/hundred-play-20261207-v3/rank.svg)
+![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/freysiatiara/hundred-play-20261207-v3/reward.svg)
 
 ## The pitch
 
